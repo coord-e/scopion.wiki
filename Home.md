@@ -1,4 +1,4 @@
-
+<div style="text-align:center"><img src ="scopion.png" /></div>
 # scopion
 scopion is a new programming language with simple syntax.
 
