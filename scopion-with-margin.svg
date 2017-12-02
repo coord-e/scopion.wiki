@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="763.26599mm"
+   height="114.90475mm"
+   viewBox="0 0 763.26599 114.90475"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.2 5c3e80d, 2017-08-06"
+   sodipodi:docname="scopion-with-margin.svg">
+  <defs
+     id="defs2" />
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.33161111"
+     inkscape:cx="2819.634"
+     inkscape:cy="217.14282"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:measure-start="7.07107,541.442"
+     inkscape:measure-end="540.432,511.137"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="1366"
+     inkscape:window-height="652"
+     inkscape:window-x="0"
+     inkscape:window-y="31"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-45.735119,-107.63393)">
+    <rect
+       id="rect26"
+       width="114.90475"
+       height="114.90475"
+       x="45.735119"
+       y="107.63393"
+       style="stroke-width:0.23518518" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot14"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"
+       transform="scale(0.26458333)"><flowRegion
+         id="flowRegion16"><rect
+           id="rect18"
+           width="28.571428"
+           height="42.857143"
+           x="1040"
+           y="451.09113" /></flowRegion><flowPara
+         id="flowPara20"></flowPara></flowRoot>    <circle
+       style="fill:none;stroke:#ffffff;stroke-width:1.22459555;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:1.2134105;stroke-opacity:1"
+       id="path28"
+       cx="105.00661"
+       cy="165.0863"
+       r="16.402796" />
+    <path
+       style="fill:none;stroke:#feffff;stroke-width:1.218503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 77.064547,165.0863 c 55.884123,0 55.884123,0 55.884123,0"
+       id="path4844"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;stroke:#feffff;stroke-width:1.218503;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 105.00661,138.44693 c 0,53.27873 0,53.27873 0,53.27873"
+       id="path4844-3"
+       inkscape:connector-curvature="0" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="183.72571"
+       y="186.1824"
+       id="text4886"><tspan
+         sodipodi:role="line"
+         id="tspan4884"
+         x="183.72571"
+         y="186.1824"
+         style="font-style:normal;font-variant:normal;font-weight:100;font-stretch:normal;font-size:81.1388855px;font-family:Lato;-inkscape-font-specification:'Lato Thin';stroke-width:0.26458332">scopion</tspan></text>
+    <rect
+       style="fill:none;stroke:#feffff;stroke-width:1;stroke-linecap:butt;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:4.58611822;stroke-opacity:1"
+       id="rect8841"
+       width="43.88298"
+       height="112.49999"
+       x="764.6181"
+       y="108.44292" />
+  </g>
+</svg>
